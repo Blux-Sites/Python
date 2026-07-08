@@ -1,0 +1,942 @@
+{
+  "brawlers": [
+    {
+      "name": "Shelly",
+      "rarity": "Starter",
+      "hp": 3700,
+      "attack_damage": "300 per pellet (5 pellets)",
+      "super_damage": "320 per pellet (9 pellets)",
+      "mechanics": "Fires a wide spread of shotgun pellets. Her Super destroys cover and knocks back enemies at point-blank range.",
+      "hypercharge": "Double Barrel - Super becomes 33% wider and focuses its blast pattern for massive damage."
+    },
+    {
+      "name": "Nita",
+      "rarity": "Rare",
+      "hp": 4000,
+      "attack_damage": "960",
+      "super_damage": "0 (Summon)",
+      "mechanics": "Sends a shockwave along the ground that can pierce multiple enemies. Her Super spawns a powerful spirit bear to attack foes.",
+      "hypercharge": "Hyper Bear - Spawns a faster, more aggressive bear with increased HP and movement speed."
+    },
+    {
+      "name": "Colt",
+      "rarity": "Rare",
+      "hp": 2800,
+      "attack_damage": "360 per bullet (6 bullets)",
+      "super_damage": "360 per bullet (12 bullets)",
+      "mechanics": "Fires an accurate, long-range stream of bullets. His Super shreds through obstacles and extends his firing range.",
+      "hypercharge": "Dual Wield - Super becomes much wider, destroying huge swaths of terrain effortlessly."
+    },
+    {
+      "name": "Bull",
+      "rarity": "Rare",
+      "hp": 5000,
+      "attack_damage": "440 per pellet (5 pellets)",
+      "super_damage": "800",
+      "mechanics": "Deals massive shotgun damage up close. His Super makes him charge forward through obstacles, dragging or knocking back foes.",
+      "hypercharge": "Juggernaut - Gains a shield that reduces incoming damage drastically during his Super charge."
+    },
+    {
+      "name": "Brock",
+      "rarity": "Rare",
+      "hp": 2400,
+      "attack_damage": "1160",
+      "super_damage": "1040 per rocket (9 rockets)",
+      "mechanics": "Fires a single long-range rocket that deals explosive splash damage. His Super rains down a barrage of rockets over an area.",
+      "hypercharge": "Rocket Rain - His Super fires a denser, wider cluster of rockets that blankets the map."
+    },
+    {
+      "name": "El Primo",
+      "rarity": "Rare",
+      "hp": 6000,
+      "attack_damage": "360 per punch (4 punches)",
+      "super_damage": "800",
+      "mechanics": "Attacks with a swift flurry of short-range punches. His Super is an epic elbow drop that breaks walls and deals area damage.",
+      "hypercharge": "Leaping El Primo - Pulls enemy Brawlers toward his landing spot instead of knocking them away."
+    },
+    {
+      "name": "Barley",
+      "rarity": "Rare",
+      "hp": 2400,
+      "attack_damage": "760 per tick",
+      "super_damage": "680 per tick",
+      "mechanics": "Throws bottles that leave lingering puddles of acid, damaging enemies twice over time. Can toss over walls.",
+      "hypercharge": "Choke Shield - Puddles from his Super slow down enemies caught in the zone."
+    },
+    {
+      "name": "Poco",
+      "rarity": "Rare",
+      "hp": 3700,
+      "attack_damage": "760",
+      "super_damage": "0 (Heal)",
+      "mechanics": "Fires a wide musical wave that passes through multiple enemies. His Super releases an even wider wave that heals allies.",
+      "hypercharge": "Medicinal Beats - Super over-heals teammates, giving them a temporary health shield."
+    },
+    {
+      "name": "Rosa",
+      "rarity": "Rare",
+      "hp": 5000,
+      "attack_damage": "460 per punch (3 punches)",
+      "super_damage": "0 (Utility Shield)",
+      "mechanics": "Fires a wide-arc trio of boxing punches. Her Super creates a tough second-skin shield that reduces all incoming damage.",
+      "hypercharge": "Grasping Roots - Her Super slows down any nearby enemies in a radius around her."
+    },
+    {
+      "name": "Jessie",
+      "rarity": "Super Rare",
+      "hp": 3000,
+      "attack_damage": "1060",
+      "super_damage": "0 (Summon)",
+      "mechanics": "Fires an energy orb that bounces between up to 3 nearby enemies. Her Super spawns an automated gun turret.",
+      "hypercharge": "Scrappy 2.0 - Her turret has increased health and shoots significantly faster."
+    },
+    {
+      "name": "Dynamike",
+      "rarity": "Super Rare",
+      "hp": 2800,
+      "attack_damage": "800 per stick (2 sticks)",
+      "super_damage": "2200",
+      "mechanics": "Lob two sticks of dynamite over walls. His Super throws a giant explosive barrel that destroys walls and heavily knocks back survivors.",
+      "hypercharge": "Boomer - Super spawns minor explosive dynamite pieces that scatter on impact."
+    },
+    {
+      "name": "Tick",
+      "rarity": "Super Rare",
+      "hp": 2200,
+      "attack_damage": "640 per mine (3 mines)",
+      "super_damage": "2000",
+      "mechanics": "Throws a cluster of three proximity mines that detonate when stepped on or after a delay. Super launches his detached tracking head.",
+      "hypercharge": "Headstrong - His tracking head deploys miniature mines as it travels toward its target."
+    },
+    {
+      "name": "8-Bit",
+      "rarity": "Super Rare",
+      "hp": 5000,
+      "attack_damage": "320 per laser (6 lasers)",
+      "super_damage": "0 (Utility Turret)",
+      "mechanics": "Fires a tight burst of long-range laser beams but has very slow movement speed. Super drops a turret that buffs team damage.",
+      "hypercharge": "Aim Bot - Damage turret now follows 8-Bit and slightly homes his team's lasers."
+    },
+    {
+      "name": "Rico",
+      "rarity": "Super Rare",
+      "hp": 2800,
+      "attack_damage": "320 per ball (5 balls)",
+      "super_damage": "320 per ball (12 balls)",
+      "mechanics": "Fires bouncy plastic bouncy balls that extend their range when ricocheting off walls. Super fires heavy piercing bouncy balls.",
+      "hypercharge": "shoot balls"
+    },
+    {
+      "name": "Darryl",
+      "rarity": "Super Rare",
+      "hp": 5300,
+      "attack_damage": "240 per shell (10 total shells)",
+      "super_damage": "400",
+      "mechanics": "Fires two shotgun blasts in quick succession. Super automatically charges over time, allowing him to roll forward and bounce off walls.",
+      "hypercharge": "Barrel Rollout - Drops a trail of fire behind him during his rolling Super."
+    },
+    {
+      "name": "Penny",
+      "rarity": "Super Rare",
+      "hp": 3200,
+      "attack_damage": "980",
+      "super_damage": "1200 per mortar blast",
+      "mechanics": "Shoots gold bags that burst into a coin spray if they hit an enemy, damaging those behind. Super spawns a long-range mortar.",
+      "hypercharge": "Golden Mortar - Mortar shoots two bombs simultaneously instead of one."
+    },
+    {
+      "name": "Carl",
+      "rarity": "Super Rare",
+      "hp": 4400,
+      "attack_damage": "740 (hits twice: out and back)",
+      "super_damage": "500 per spin tick",
+      "mechanics": "Throws his pickaxe like a boomerang, piercing enemies. Can't attack again until it returns. Super spins him into a high-speed whirlwind.",
+      "hypercharge": "Hyper Spin - Leaves a trail of rocks behind him while spinning, which damages enemies."
+    },
+    {
+      "name": "Jacky",
+      "rarity": "Super Rare",
+      "hp": 5000,
+      "attack_damage": "1240",
+      "super_damage": "0 (Utility Pull)",
+      "mechanics": "Rides her jackhammer to deal 360-degree area damage around herself. Super sucks in nearby enemies, giving her a shield.",
+      "hypercharge": "Seismic Wave - Jacky slows down all enemies pulled in by her Super."
+    },
+    {
+      "name": "Gus",
+      "rarity": "Super Rare",
+      "hp": 3200,
+      "attack_damage": "1000",
+      "super_damage": "0 (Shield)",
+      "mechanics": "Shoots balloons that fill up a soul meter. When full, his next attack leaves a healing spirit. Super shields himself or a teammate.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Bo",
+      "rarity": "Epic",
+      "hp": 3600,
+      "attack_damage": "600 per arrow (3 arrows)",
+      "super_damage": "1440 per mine (3 mines)",
+      "mechanics": "Fires three explosive arrows. Super drops three invisible stealth mines on the ground that explode and knock back enemies on contact.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Emz",
+      "rarity": "Epic",
+      "hp": 3600,
+      "attack_damage": "520 per tick (up to 3 ticks)",
+      "super_damage": "240 per tick",
+      "mechanics": "Blasts a lingering cloud of toxic hairspray that deals more damage the longer enemies stand in it. Super creates a massive slow zone around her.",
+      "hypercharge": "Toxic Aura - Pushes back enemies instantly when activating her Super."
+    },
+    {
+      "name": "Stu",
+      "rarity": "Epic",
+      "hp": 2900,
+      "attack_damage": "540 per firework (2 fireworks)",
+      "super_damage": "200 (Dash trail)",
+      "mechanics": "Fires two direct fireworks. Striking an enemy charges his short-range dash Super *instantly* (1 hit required). Super leaves a burning trail.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Piper",
+      "rarity": "Epic",
+      "hp": 2400,
+      "attack_damage": "1700 (At max range)",
+      "super_damage": "900 per grenade (4 grenades)",
+      "mechanics": "Sniper bullet that deals more damage the further it travels. Super leaps her away, leaving behind four live grenades.",
+      "hypercharge": "Booby Trap - Drops twice as many bombs when leaping away with her Super."
+    },
+    {
+      "name": "Pam",
+      "rarity": "Epic",
+      "hp": 4800,
+      "attack_damage": "260 per scrap metal (9 pieces)",
+      "super_damage": "0 (Healing Turret)",
+      "mechanics": "Sprays a wide volley of scrap metal in an erratic pattern. Super drops a stationary healing turret that constantly patches up allies.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Frank",
+      "rarity": "Epic",
+      "hp": 7000,
+      "attack_damage": "1240",
+      "super_damage": "1240",
+      "mechanics": "Slams his hammer down, creating an attack shockwave (must stop moving to attack). Super breaks walls and stuns enemies.",
+      "hypercharge": "Unstoppable Slams - Frank cannot be knocked back or interrupted while performing his attacks."
+    },
+    {
+      "name": "Bibi",
+      "rarity": "Epic",
+      "hp": 4800,
+      "attack_damage": "1400",
+      "super_damage": "900",
+      "mechanics": "Swings her bat in a wide arc. At full ammo, her Home Run bar charges, allowing her swing to knock back enemies. Super fires a bouncing bubble gum.",
+      "hypercharge": "Sticky Gum - Her Super bubble splits into two pieces upon hitting an enemy."
+    },
+    {
+      "name": "Bea",
+      "rarity": "Epic",
+      "hp": 2400,
+      "attack_damage": "800 (Supercharges next hit to 2200)",
+      "super_damage": "100 per bee (7 bees)",
+      "mechanics": "Fires a long-range bee drone. Hitting an enemy supercharges her next shot to deal massive damage. Super launches a swarm of slowing drones.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Nani",
+      "rarity": "Epic",
+      "hp": 2600,
+      "attack_damage": "800 per orb (3 light orbs)",
+      "super_damage": "3200",
+      "mechanics": "Fires three light orbs that converge at a chosen point. Super takes control of her remote drone Peep, steering him directly into enemies to explode.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Edgar",
+      "rarity": "Epic",
+      "hp": 3300,
+      "attack_damage": "540 per hit (2 hits)",
+      "super_damage": "0 (Utility Leap)",
+      "mechanics": "Fast punches from his scarf that heal him for 35% of damage dealt. Super auto-charges and leaps him over obstacles with a speed boost.",
+      "hypercharge": "Outburst - Grants an extra 25% reload speed boost and rapid Super recharge after jumping."
+    },
+    {
+      "name": "Griff",
+      "rarity": "Epic",
+      "hp": 3400,
+      "attack_damage": "260 per coin (9 coins)",
+      "super_damage": "330 per banknote (5 notes)",
+      "mechanics": "Throws 3 waves of 3 coins. Super throws piercing banknotes that travel forward, deal damage based on distance, and return like boomerangs.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Grom",
+      "rarity": "Epic",
+      "hp": 3000,
+      "attack_damage": "1060",
+      "super_damage": "1600",
+      "mechanics": "Lobs a Bud bomb that explodes in a clean 4-directional plus (+) shape. Super throws a massive bomb that destroys terrain in a larger cross pattern.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Bonnie",
+      "rarity": "Epic",
+      "hp": "4800 (Cannon) / 3000 (Clyde Form)",
+      "attack_damage": "1000 (Cannon) / 580 x3 (Clyde)",
+      "super_damage": "1100 (Launch damage)",
+      "mechanics": "Cannon form is slow with long-range single shots. Super launches her out of the cannon, changing her to a fast, short-range assassin.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Gale",
+      "rarity": "Epic",
+      "hp": 3600,
+      "attack_damage": "280 per snowball (5 snowballs)",
+      "super_damage": "620",
+      "mechanics": "Fires a wide line of 5 piercing snowballs. Super unleashes a massive, wide wind blast that violently pushes back all enemies.",
+      "hypercharge": "Blizzard Burst - His Super leaves a freezing trail that slows down anyone pushed through it."
+    },
+    {
+      "name": "Colette",
+      "rarity": "Epic",
+      "hp": 3400,
+      "attack_damage": "37% of enemy's current health",
+      "super_damage": "20% of enemy's max health (per hit)",
+      "mechanics": "Taxing shot that scales based on target health (deals flat damage to bosses/boxes). Super is a swift forward-and-back dash.",
+      "hypercharge": "Teen Spirit - Spawns a physical shadow that mirrors her dash, dealing extra damage."
+    },
+    {
+      "name": "Lou",
+      "rarity": "Epic",
+      "hp": 3200,
+      "attack_damage": "440 per snowcone (3 cones)",
+      "super_damage": "40 per second",
+      "mechanics": "Shoots snowcones that fill an enemy's frost meter. Full meter freezes the target for 1.5s. Super throws a slippery ice syrup dome.",
+      "hypercharge": "Deep Freeze - Instantly freezes any enemy standing inside his ice rink Super."
+    },
+    {
+      "name": "Kit",
+      "rarity": "Legendary",
+      "hp": 3000,
+      "attack_damage": "1600 (Solo) / 2000 (Attached Thrower)",
+      "super_damage": "250 per tick (Stun latch)",
+      "mechanics": "Melee claw attacks. Super leaps and attaches to Brawlers. Attaching to enemies stuns them; attaching to allies turns Kit into a thrower who heals them.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Mortis",
+      "rarity": "Mythic",
+      "hp": 3800,
+      "attack_damage": "940",
+      "super_damage": "900",
+      "mechanics": "Dashes forward with every swing of his shovel, traveling across the map. Super summons a swarm of bats that deals damage and steals health.",
+      "hypercharge": "Blood Feast - His bats return twice as fast and heal Mortis for an extra percentage."
+    },
+    {
+      "name": "Tara",
+      "rarity": "Mythic",
+      "hp": 3100,
+      "attack_damage": "440 per card (3 cards)",
+      "super_damage": "800",
+      "mechanics": "Throws three piercing tarot cards in a slight cone. Super throws a gravity well that pulls in multiple enemies and explodes.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Gene",
+      "rarity": "Mythic",
+      "hp": 3600,
+      "attack_damage": "960 (Splits into 6 small projectiles)",
+      "super_damage": "0 (Utility Pull)",
+      "mechanics": "Fires a magical smoke ball that splits into a wide cone if it misses. Super fires a magic hand that pulls an enemy straight to him.",
+      "hypercharge": "Hyper Hand - His magic hand splits into three prongs, capable of grabbing multiple targets."
+    },
+    {
+      "name": "Max",
+      "rarity": "Mythic",
+      "hp": 3300,
+      "attack_damage": "320 per blaster shot (4 shots)",
+      "super_damage": "0 (Utility Speed Boost)",
+      "mechanics": "Fires a rapid quad-shot blaster burst and moves very fast. Super drops a temporary speed-enhancing zone for her and all teammates.",
+      "hypercharge": "Speed Demon - Throws a localized speed power-up to allies that recharges their Supers automatically."
+    },
+    {
+      "name": "Mr. P",
+      "rarity": "Mythic",
+      "hp": 3400,
+      "attack_damage": "760 (bounces over walls/targets)",
+      "super_damage": "0 (Summon Base)",
+      "mechanics": "Fires heavy suitcases that bounce over targets or walls, exploding on landfall. Super deploys a home base that spawns robotic penguin porters.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Sprout",
+      "rarity": "Mythic",
+      "hp": 3000,
+      "attack_damage": "980",
+      "super_damage": "0 (Wall Structure)",
+      "mechanics": "Lobs a seed bomb that bounces around before exploding. Super throws a seed capsule that grows into a temporary physical wall of hedge blocks.",
+      "hypercharge": "Thorns - His physical hedge walls deal damage to any enemy that touches them."
+    },
+    {
+      "name": "Byron",
+      "rarity": "Mythic",
+      "hp": 2400,
+      "attack_damage": "380 per tick (3 ticks)",
+      "super_damage": "1500",
+      "mechanics": "Darts deal damage-over-time to enemies, or heal-over-time if shot at teammates. Super drops a potion bottle that instantly heals allies/hurts foes.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Squeak",
+      "rarity": "Mythic",
+      "hp": 3600,
+      "attack_damage": "1080",
+      "super_damage": "720 per sticky blob (6 blobs)",
+      "mechanics": "Fires globs of explosive drool that stick to walls and enemies before exploding with a delay. Super bursts into 6 smaller sticky bombs.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Amber",
+      "rarity": "Legendary",
+      "hp": 3200,
+      "attack_damage": "200 per fire breath tick",
+      "super_damage": "1920 (Ignited puddle)",
+      "mechanics": "Holds down attack to channel a continuous stream of fire from a fluid ammo bar. Super throws a puddle of oil that can be ignited with her fire.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Meg",
+      "rarity": "Legendary",
+      "hp": "2300 (Base) / 5000 (Mecha Form)",
+      "attack_damage": "300 x2 (Base) / 240 x8 (Mecha)",
+      "super_damage": "2400 (Mecha sword swipe)",
+      "mechanics": "Starts in a weak human form. Super calls in a giant Mecha suit with massive health and bullet output. Mecha slowly decays in health over time.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Surge",
+      "rarity": "Legendary",
+      "hp": 3300,
+      "attack_damage": "1180",
+      "super_damage": "240",
+      "mechanics": "Fires juice shots that split horizontally on contact. Super leaps Surge up, upgrading his traits (Stage 1-4) for the rest of the life.",
+      "hypercharge": "Max Level - Instantly jumps Surge to Stage 5, where shots split even if they don't hit an enemy."
+    },
+    {
+      "name": "Chester",
+      "rarity": "Legendary",
+      "hp": 3700,
+      "attack_damage": "640 per bell (Cycles 1, 2, 3, 4 bells)",
+      "super_damage": "Varies (5 random Supers)",
+      "mechanics": "Attacks cycle through throwing 1, 2, 3, then 4 bells in a spread. His Super is randomized between an explosive, a slow, a stun, a poison, or a heal.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Cordelius",
+      "rarity": "Legendary",
+      "hp": 3200,
+      "attack_damage": "730 per mushroom (2 mushrooms)",
+      "super_damage": "0 (Realm Phase)",
+      "mechanics": "Shoots two mushrooms in short range. Super shoots a shadow shadow-shroom that transports Cordelius and his target to the Shadow Realm for 8 seconds.",
+      "hypercharge": "Complete Darkness - Slows the enemy down instantly when hitting them into the Shadow Realm."
+    },
+    {
+      "name": "Draco",
+      "rarity": "Legendary",
+      "hp": 5500,
+      "attack_damage": "1200 (More damage if hit perfectly with tip)",
+      "super_damage": "0 (Dragon Ride)",
+      "mechanics": "Lances enemies with a guitar. Super mounts a fire-breathing dragon, increasing his speed, changing his attack to a wide fire spray, and reducing damage taken.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Kenji",
+      "rarity": "Legendary",
+      "hp": 4000,
+      "attack_damage": "1000",
+      "super_damage": "2200",
+      "mechanics": "Alternates his main attack between a forward dash-slash and a wide circular sweeping slash, healing on hits. Super delivers an invincible cross slash.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Moe",
+      "rarity": "Mythic",
+      "hp": 3200,
+      "attack_damage": "500 per rock (splits)",
+      "super_damage": "0 (Drill Form)",
+      "mechanics": "Throws trash stones that shatter into smaller pieces. Super burrows him into a mechanical drilling machine that rams over walls and drills enemies.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Clancy",
+      "rarity": "Mythic",
+      "hp": 3300,
+      "attack_damage": "800",
+      "super_damage": "600 per bullet barrage",
+      "mechanics": "Earns tokens by hitting enemies. Token stages upgrade his main weapon from 1 bullet to a wide spread and enhance his Super to step-dash across lanes.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Berry",
+      "rarity": "Epic",
+      "hp": 2800,
+      "attack_damage": "660 per tick",
+      "super_damage": "1300 + spin drop",
+      "mechanics": "Lobs ice cream scoops that deal damage over time to enemies or heal teammates over time. Super charges from healing allies and lets him dash-spin.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Lily",
+      "rarity": "Mythic",
+      "hp": 4200,
+      "attack_damage": "1200",
+      "super_damage": "1000",
+      "mechanics": "Melee plant stabber. Super shoots a vine projectile; if it hits an opponent, Lily instantly teleports directly behind them to assassinate.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Angelo",
+      "rarity": "Epic",
+      "hp": 3000,
+      "attack_damage": "Up to 2200 (Hold to charge)",
+      "super_damage": "0 (Poison Marsh)",
+      "mechanics": "Hold down the attack button to charge up a massive single sniper arrow. Super creates a toxic marsh area that coats his arrows in venom.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Melodie",
+      "rarity": "Mythic",
+      "hp": 4100,
+      "attack_damage": "920",
+      "super_damage": "0 (Triple Dash)",
+      "mechanics": "Hitting long-range notes creates up to 3 musical notes orbiting her body, dealing melee orbital damage. Super unlocks 3 separate linear dashes.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Mico",
+      "rarity": "Mythic",
+      "hp": 3000,
+      "attack_damage": "1090",
+      "super_damage": "2000",
+      "mechanics": "Jumps with every single basic attack, making him completely immune to damage while mid-air. Super launches him high into the sky before crashing down.",
+      "hypercharge": "Sound Check - Super stuns all enemies hit by his landing blast."
+    },
+    {
+      "name": "Charlie",
+      "rarity": "Mythic",
+      "hp": 3300,
+      "attack_damage": "800",
+      "super_damage": "0 (Cocoon Wrap)",
+      "mechanics": "Fires a yo-yo hair strand that returns upon hitting an enemy or max range. Super wraps an enemy in a hair cocoon, trapping them out of play.",
+      "hypercharge": "Slimy Trap - Spawns spiders around the cocoon target to attack when they break out."
+    },
+    {
+      "name": "Pearl",
+      "rarity": "Epic",
+      "hp": 4200,
+      "attack_damage": "260 per cookie (6 cookies)",
+      "super_damage": "1550",
+      "mechanics": "Passively charges Heat over time; higher heat increases her cookie gun damage. Super uses all heat to detonate a massive explosion around herself.",
+      "hypercharge": "Overbaked - Her Super leaves a burning ground zone that burns enemies over time."
+    },
+    {
+      "name": "Maisie",
+      "rarity": "Epic",
+      "hp": 3600,
+      "attack_damage": "1280",
+      "super_damage": "1240",
+      "mechanics": "Fires pressure rockets that accelerate in speed the further they fly. Super creates an expanding shockwave circle around her that knocks back everyone.",
+      "hypercharge": "Aftershock - Her Super shockwave automatically throws out standard basic projectiles in all directions."
+    },
+    {
+      "name": "Hank",
+      "rarity": "Epic",
+      "hp": 5400,
+      "attack_damage": "Up to 1800 (Hold to balloon inflate)",
+      "super_damage": "1000 per fish torpedo (6 torpedos)",
+      "mechanics": "Hold to inflate a giant water bubble that expands around him and explodes through walls. Super shoots 6 torpedoes in a circular ring blast.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "R-T",
+      "rarity": "Mythic",
+      "hp": 3900,
+      "attack_damage": "700",
+      "super_damage": "200 (Split ping)",
+      "mechanics": "Marks enemies hit by his trackers. Marked targets take extra damage from the next source. Super splits his upper body from his legs, changing to area attacks.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Willow",
+      "rarity": "Mythic",
+      "hp": 2800,
+      "attack_damage": "500 per tick (Poison)",
+      "super_damage": "0 (Mind Control)",
+      "mechanics": "Throws toxic swamp flasks over walls that apply poison damage over time. Super fires a tadpole that mind-controls an enemy brawler for 4 seconds.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Buster",
+      "rarity": "Mythic",
+      "hp": 5200,
+      "attack_damage": "1320 (Deals more up close)",
+      "super_damage": "0 (Projector Shield)",
+      "mechanics": "Shoots lens flares in a short cone. Super pulls up a giant light shield that blocks and reflects enemy projectiles straight back at them.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Sam",
+      "rarity": "Epic",
+      "hp": 5400,
+      "attack_damage": "800 (With Knuckles) / 400 (Fists)",
+      "super_damage": "1400 (Knuckle throw)",
+      "mechanics": "Starts the match with his Super fully charged. Super throws his Knuckle Busters down, dealing damage. Re-activating his Super recalls them back to his hands.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Otis",
+      "rarity": "Mythic",
+      "hp": 3400,
+      "attack_damage": "460 per ink drop (3 drops)",
+      "super_damage": "440",
+      "mechanics": "Fires a string of 3 ink droplets. His Super launches his starfish pal Cil, latching onto an enemy and silencing them (unable to attack or use supers) for 3s.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Janet",
+      "rarity": "Mythic",
+      "hp": 3200,
+      "attack_damage": "940 (Hold to narrow cone/extend range)",
+      "super_damage": "600 per bomb",
+      "mechanics": "Fires a musical shockwave. Holding the attack button focuses and lengthens its range. Super activates a jetpack, flying over walls while dropping bombs.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Eve",
+      "rarity": "Mythic",
+      "hp": 3000,
+      "attack_damage": "320 / 480 / 640 (3 small-to-large eggs)",
+      "super_damage": "0 (Summon Nest)",
+      "mechanics": "Can permanently float over water hazards. Fires 3 scaling egg shots. Super drops a large alien nest that hatches 3 tracking hatchlings to drain enemies.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Lola",
+      "rarity": "Epic",
+      "hp": 3800,
+      "attack_damage": "260 per diamond (6 diamonds)",
+      "super_damage": "0 (Clone Summon)",
+      "mechanics": "Fires a sparkling fan of starry diamonds. Super deploys an ego clone that completely mirrors Lola's exact directional movements and attacks.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Ash",
+      "rarity": "Epic",
+      "hp": 5200,
+      "attack_damage": "800",
+      "super_damage": "300 per R.A.T. (5 total rats)",
+      "mechanics": "Slams his broom down. Taking or dealing damage fills his Rage Bar, making him run faster and strike much harder. Super deploys tracking trash rats.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Buzz",
+      "rarity": "Mythic",
+      "hp": 4800,
+      "attack_damage": "420 per punch (5 punches)",
+      "super_damage": "0 (Grapple Torpedo)",
+      "mechanics": "Charges his Super passively by standing near enemies. Super launches a rescue torpedo; hitting a wall or enemy pulls Buzz to it, stunning nearby foes.",
+      "hypercharge": "Hyper Hook - Super grapple range is extended and stuns targets in a slightly wider blast.",
+      "note": "Has special event transformations via Godzilla and Starr Nova events."
+    },
+    {
+      "name": "Belle",
+      "rarity": "Epic",
+      "hp": 2600,
+      "attack_damage": "1040",
+      "super_damage": "500",
+      "mechanics": "Fires electro-bolts that bounce back and forth between grouped enemies. Super marks a single target, causing them to take extra damage from all sources.",
+      "hypercharge": "Magnetic Targeting - Her Super projectile homes in slightly toward targets."
+    },
+    {
+      "name": "Ruffs",
+      "rarity": "Mythic",
+      "hp": 2800,
+      "attack_damage": "560 per laser (2 parallel lasers)",
+      "super_damage": "1000",
+      "mechanics": "Fires two parallel lasers that bounce off walls independently. Super calls a supply drop that deals heavy splash damage and leaves a stat-boosting power-up.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Crow",
+      "rarity": "Legendary",
+      "hp": 2400,
+      "attack_damage": "320 per dagger + poison ticks",
+      "super_damage": "320 per dagger (thrown in a ring)",
+      "mechanics": "Throws a triple spread of daggers that apply a healing-reducing poison over time. Super launches him into the air, throwing daggers on takeoff/landing.",
+      "hypercharge": "Utility Knife - Super daggers pierce through targets and return to Crow like boomerangs."
+    },
+    {
+      "name": "Spike",
+      "rarity": "Legendary",
+      "hp": 2400,
+      "attack_damage": "560 per cactus (splits into 6 spikes)",
+      "super_damage": "400 per second",
+      "mechanics": "Throws a cactus bomb that bursts into 6 spikes in a fixed pattern. Super creates a massive patch of thorns that slows down and damages targets.",
+      "hypercharge": "Blooming Cactus - Super radius increases by 20%, controlling larger areas."
+    },
+    {
+      "name": "Leon",
+      "rarity": "Legendary",
+      "hp": 3200,
+      "attack_damage": "480 per blade (4 blades, drops off at range)",
+      "super_damage": "0 (Invisibility Utility)",
+      "mechanics": "Throws 4 spinning spinner blades (more damage up close). Super makes Leon completely invisible to enemies for 6 seconds unless he approaches too close.",
+      "hypercharge": "Liminal Stealth - Leon remains fully invisible even while attacking enemies during his Super."
+    },
+    {
+      "name": "Sandy",
+      "rarity": "Legendary",
+      "hp": 4000,
+      "attack_damage": "1060",
+      "super_damage": "0 (Invisibility Storm)",
+      "mechanics": "Throws sharp, piercing sand grains in a wide arc. Super summons a massive sandstorm that turns Sandy and all allies inside it completely invisible.",
+      "hypercharge": "Swift Sand - His sandstorm instantly silences and slows enemies for a brief moment upon activation."
+    },
+    {
+      "name": "Gray",
+      "rarity": "Mythic",
+      "hp": 3300,
+      "attack_damage": "1160",
+      "super_damage": "0 (Portal Teleport)",
+      "mechanics": "Fires an invisible line marking that shoots a projectile. Super instantly spawns two connected inter-dimensional portals for instant team teleporting.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Fang",
+      "rarity": "Mythic",
+      "hp": 4300,
+      "attack_damage": "1360 (Melee kick) / 340 (Shoe fly)",
+      "super_damage": "1200",
+      "mechanics": "Performs a heavy melee kick; if it misses, his shoe flies off as a long-range projectile. Super is a chain-kick that dashes through up to 4 targets.",
+      "hypercharge": "Dragon Kick - His Super can now pass cleanly through walls, breaking them down in the process."
+    },
+    {
+      "name": "Larry & Lawrie",
+      "rarity": "Epic",
+      "hp": 3000,
+      "attack_damage": "840 (Explodes twice)",
+      "super_damage": "0 (Summon Twin)",
+      "mechanics": "Larry throws ticket packets that explode twice. Super summons his robotic police twin Lawrie, who tracks and shoots down targets autonomously.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Chuck",
+      "rarity": "Mythic",
+      "hp": 4300,
+      "attack_damage": "1080",
+      "super_damage": "2000",
+      "mechanics": "Shoots steam clouds. Super places a train post on the ground. When multiple posts are down, activating his Super dashes Chuck at high speeds from post to post.",
+      "hypercharge": "Shouting fire when usoing super."
+    },
+    {
+      "name": "Doug",
+      "rarity": "Mythic",
+      "hp": 5000,
+      "attack_damage": "1200 (More damage at center splash)",
+      "super_damage": "0 (Resurrection)",
+      "mechanics": "Splash attacks nearby targets, healing allies or damaging enemies. Super throws a second-chance hot dog item; if he or an ally dies with it, they instantly revive.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Mandy",
+      "rarity": "Epic",
+      "hp": 2800,
+      "attack_damage": "1200 (Range extends when standing still)",
+      "super_damage": "2500",
+      "mechanics": "Standing perfectly still focuses her range, allowing her candy dispenser to shoot incredibly far. Super fires a massive map-wide laser beam.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Damian",
+      "rarity": "Mythic",
+      "hp": 3400,
+      "attack_damage": "900",
+      "super_damage": "1200",
+      "mechanics": "Fires curses that weaken target defenses. Super summons phantoms to shadow and torment targets across the arena.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Starr Nova",
+      "rarity": "Mythic",
+      "hp": 3700,
+      "attack_damage": "540 (2 blonde projectiles)",
+      "super_damage": "300",
+      "mechanics": "Uses her anime hair to fire projectiles. Super transforms her into her ultimate form with a Nova sword, granting movement speed and lifesteal.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Sirius",
+      "rarity": "Legendary",
+      "hp": 3100,
+      "attack_damage": "1100",
+      "super_damage": "1400",
+      "mechanics": "Shoots cosmic light fragments. Super forms a black hole anomaly pulling nearby objects into a point vortex.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Pierce",
+      "rarity": "Epic",
+      "hp": 2800,
+      "attack_damage": "1200",
+      "super_damage": "1500",
+      "mechanics": "Fires linear armor-piercing needles that deal consistent damage disregarding defensive shield buffs.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Mina",
+      "rarity": "Mythic",
+      "hp": 3300,
+      "attack_damage": "850",
+      "super_damage": "1100",
+      "mechanics": "Burrows explosive underground tremors that pop up under foes. Super collapses a crater hole slowing movement.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Shade",
+      "rarity": "Mythic",
+      "hp": 2900,
+      "attack_damage": "950",
+      "super_damage": "0 (Shadow Meld)",
+      "mechanics": "Slips shadow attacks through barriers. Super grants ghost tracking, blending Shade out of vision temporarily.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Trunk",
+      "rarity": "Epic",
+      "hp": 5500,
+      "attack_damage": "1000",
+      "super_damage": "800",
+      "mechanics": "Heavy Vanguard wood-slammer. Super creates a localized defensive timber thicket blocking straight lines.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Najia",
+      "rarity": "Legendary",
+      "hp": 3200,
+      "attack_damage": "1050",
+      "super_damage": "1300",
+      "mechanics": "Weaves sand-sculpted daggers that track wide angles. Super calls an oasis sandstorm blinding enemy displays.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Glowbert",
+      "rarity": "Mythic",
+      "hp": 3400,
+      "attack_damage": "800",
+      "super_damage": "0 (Flash)",
+      "mechanics": "Fires luminescent neon spores that reveal brush vision. Super flashes an blinding bulb stalling enemy fire directions.",
+      "hypercharge": "Glowberts hypercharge makes his super 360*"
+    },
+    {
+      "name": "Juju",
+      "rarity": "Epic",
+      "hp": 3800,
+      "attack_damage": "920",
+      "super_damage": "1150",
+      "mechanics": "Throws enchanted doll vessels. Super links target damage, transferring portions of inflicted pain back across lanes.",
+      "hypercharge": "Not Available",
+      "note": "Featured with unique transformation mechanics during the Starr Nova event."
+    },
+    {
+      "name": "Meeple",
+      "rarity": "Epic",
+      "hp": 3300,
+      "attack_damage": "1260",
+      "super_damage": "0 (Utility Pierce Zone)",
+      "mechanics": "Fires a powerful projectile that slightly homes towards the nearest enemy. Super rolls a NAT21, allowing team projectiles to pierce through environment for 10 seconds.",
+      "hypercharge": "The Last Rulebender - Super covers a larger area and allows teammates to walk through walls and water."
+    },
+    {
+      "name": "Finx",
+      "rarity": "Mythic",
+      "hp": 3700,
+      "attack_damage": "900 (fires 3 long range projectiles)",
+      "super_damage": "0 (Time Warp Zone)",
+      "mechanics": "Fires three parallel projectiles from his scepter (outer ones deal 50% damage). Super creates a Time Warp zone that slows enemy projectiles by 70% and speeds up team projectiles by 30%.",
+      "hypercharge": "Chronosphere - Activates an additional Time Warp field around himself that follows his physical movement."
+    },
+    {
+      "name": "Alli",
+      "rarity": "Epic",
+      "hp": 4600,
+      "attack_damage": "980",
+      "super_damage": "1250",
+      "mechanics": "Throws hydraulic anchor hooks. Super reels Alli towards specific map hooks or brings lightweight targets closer.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Jae-yong",
+      "rarity": "Mythic",
+      "hp": 3300,
+      "attack_damage": "1020",
+      "super_damage": "1400",
+      "mechanics": "Performs quick-step martial kicks. Super executes a roundhouse whirlwind knocking away side lane pressure.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Lumi",
+      "rarity": "Legendary",
+      "hp": 2800,
+      "attack_damage": "900",
+      "super_damage": "0 (Aurora)",
+      "mechanics": "Projects iridescent frost waves. Super sets an Aurora field giving massive defense boosts to critically low allies.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Gigi",
+      "rarity": "Mythic",
+      "hp": 4000,
+      "attack_damage": 1200,
+      "super_damage": "1100",
+      "mechanics": "By dodging enemies bullets Gigi charges her super.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Kaze",
+      "rarity": "Mythic",
+      "hp": 3000,
+      "attack_damage": "1000",
+      "super_damage": "1200",
+      "mechanics": "Fires swift wind slashes that pierce lines. Super conjures a traveling tornado pulling objects off center.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Ziggy",
+      "rarity": "Epic",
+      "hp": 3400,
+      "attack_damage": "940",
+      "super_damage": "1150",
+      "mechanics": "Fires unstable electric plasma sparks. Super calls down lightning bolts striking clustered groupings.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Ollie",
+      "rarity": "Mythic",
+      "hp": 3200,
+      "attack_damage": "900",
+      "super_damage": "0 (Skate)",
+      "mechanics": "Fires slingshot pellets. Super increases skateboard speed allowing ollies over mid-sized low walls.",
+      "hypercharge": "Not Available"
+    },
+    {
+      "name": "Nori",
+      "rarity": "Epic",
+      "hp": 3100,
+      "attack_damage": "930",
+      "super_damage": "1200",
+      "mechanics": "Throws razor-sharp seaweed blades wrapping targets. Super rolls a giant tidal sushi wave sweeping back lanes.",
+      "hypercharge": "Not Available"
+    }
+  ]
+}
